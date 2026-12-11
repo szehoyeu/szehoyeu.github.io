@@ -1,6 +1,6 @@
 ---
 title: "Day 02 — Linux Users, Groups and Permissions You Can Actually Read"
-date: 2026-12-11 06:00:00 -0800
+date: 2026-12-11 00:05:00 -0800
 categories: [Security Training]
 tags: [SecurityTraining, Week01, Linux, Permissions]
 ---
