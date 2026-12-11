@@ -10,9 +10,10 @@ on:
       - README.md
       - LICENSE
   # Daily rebuild so future-dated posts (the security training series) go live
-  # on their own date even when no push happens. 14:00 UTC = 06:00 PT.
+  # on their own date even when no push happens. 13:30 UTC = 05:30 PT, half an
+  # hour before agentbrief's 06:00 PT build reads the index.
   schedule:
-    - cron: "0 14 * * *"
+    - cron: "30 13 * * *"
   workflow_dispatch:
 
 permissions:
