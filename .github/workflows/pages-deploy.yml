@@ -9,6 +9,10 @@ on:
       - .gitignore
       - README.md
       - LICENSE
+  # Daily rebuild so future-dated posts (the security training series) go live
+  # on their own date even when no push happens. 14:00 UTC = 06:00 PT.
+  schedule:
+    - cron: "0 14 * * *"
   workflow_dispatch:
 
 permissions:
