@@ -1,0 +1,40 @@
+{%- comment -%}
+  Previous / next navigation for the Security Training series.
+
+  Chirpy has no series concept, so this walks the published posts in the
+  "Security Training" category. Future-dated posts are not in site.posts yet,
+  so the newest live post falls back to a link to the index instead of a dead
+  next link. Nothing here needs editing as the series grows.
+{%- endcomment -%}
+{%- assign series = site.posts | where_exp: "p", "p.categories contains 'Security Training'" | sort: "date" -%}
+{%- assign idx = -1 -%}
+{%- for p in series -%}
+  {%- if p.url == page.url -%}{%- assign idx = forloop.index0 -%}{%- endif -%}
+{%- endfor -%}
+{%- assign prevp = nil -%}
+{%- assign nextp = nil -%}
+{%- if idx > 0 -%}
+  {%- assign pi = idx | minus: 1 -%}
+  {%- assign prevp = series[pi] -%}
+{%- endif -%}
+{%- assign ni = idx | plus: 1 -%}
+{%- if idx >= 0 and ni < series.size -%}
+  {%- assign nextp = series[ni] -%}
+{%- endif -%}
+
+<hr>
+
+<p><strong>Security Training</strong> &mdash; 8 weeks, 40 posts.
+<a href="https://agentbrief.pages.dev/training/">All 40 posts and the schedule &rarr;</a></p>
+
+<ul>
+{% if prevp %}
+  <li>&larr; Day {{ prevp.day }}: <a href="{{ prevp.url | relative_url }}">{{ prevp.title }}</a></li>
+{% endif %}
+{% if nextp %}
+  <li>&rarr; Day {{ nextp.day }}: <a href="{{ nextp.url | relative_url }}">{{ nextp.title }}</a></li>
+{% else %}
+  <li>&rarr; Next post publishes on the next weekday &mdash; the schedule is in the
+  <a href="https://agentbrief.pages.dev/training/">index</a>.</li>
+{% endif %}
+</ul>

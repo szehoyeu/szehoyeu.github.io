@@ -3,6 +3,7 @@ title: "Day 01 — Security Foundations, Your Lab, and First Contact with Linux"
 date: 2026-12-10 06:00:00 -0800
 categories: [Security Training]
 tags: [SecurityTraining, Week01, Linux, Fundamentals]
+day: 1
 ---
 
 This is day one of an eight-week, forty-day security engineering course. One post
@@ -330,3 +331,5 @@ lab box. It publishes tomorrow (weekday schedule).
 
 If something in this post did not land, name it now — a one-sentence gap is the most
 useful input the next post can get.
+
+{% include training-nav.html %}

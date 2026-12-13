@@ -3,6 +3,7 @@ title: "Day 03 — Processes, Services and Listening Sockets"
 date: 2026-12-14 00:05:00 -0800
 categories: [Security Training]
 tags: [SecurityTraining, Week01, Linux, Processes]
+day: 3
 ---
 
 Permissions told you what a file allows. Today is about what is actually *running*:
@@ -348,3 +349,5 @@ Linux evidence to Windows 4624/4625/4672.
 If a step here behaved differently on your distro, note it. `sshd` dropping privileges
 itself instead of using `User=` is exactly the kind of detail that makes one host
 differ from the next, and the difference is worth a sentence in your notes.
+
+{% include training-nav.html %}

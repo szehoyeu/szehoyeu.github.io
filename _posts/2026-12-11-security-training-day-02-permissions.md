@@ -3,6 +3,7 @@ title: "Day 02 — Linux Users, Groups and Permissions You Can Actually Read"
 date: 2026-12-11 00:05:00 -0800
 categories: [Security Training]
 tags: [SecurityTraining, Week01, Linux, Permissions]
+day: 2
 ---
 
 Day 01 ended on a permission string. Today the model behind it: who a process is,
@@ -403,3 +404,5 @@ socket bound to `0.0.0.0`. It publishes Monday.
 If a step here did not behave as described, that is worth writing down: distro
 differences in permission defaults are exactly the kind of thing that turns a lab
 into a production surprise.
+
+{% include training-nav.html %}
