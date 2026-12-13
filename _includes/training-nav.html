@@ -29,10 +29,10 @@
 
 <ul>
 {% if prevp %}
-  <li>&larr; Day {{ prevp.day }}: <a href="{{ prevp.url | relative_url }}">{{ prevp.title }}</a></li>
+  <li>&larr; <a href="{{ prevp.url | relative_url }}">{{ prevp.title }}</a></li>
 {% endif %}
 {% if nextp %}
-  <li>&rarr; Day {{ nextp.day }}: <a href="{{ nextp.url | relative_url }}">{{ nextp.title }}</a></li>
+  <li>&rarr; <a href="{{ nextp.url | relative_url }}">{{ nextp.title }}</a></li>
 {% else %}
   <li>&rarr; Next post publishes on the next weekday &mdash; the schedule is in the
   <a href="https://agentbrief.pages.dev/training/">index</a>.</li>
