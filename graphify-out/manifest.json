@@ -1,0 +1,52 @@
+{
+  ".github/workflows/pages-deploy.yml": {
+    "mtime": 1796961374.8079944,
+    "seen": 1797621625.3208325,
+    "ast_hash": "7bab3b71301dd79721700e224062ea99",
+    "semantic_hash": "7bab3b71301dd79721700e224062ea99"
+  },
+  ".vscode/launch.json": {
+    "mtime": 1796960390.7171216,
+    "seen": 1797621625.322053,
+    "ast_hash": "8536c0b1b0a5a6da1637feed7ca91d43",
+    "semantic_hash": "8536c0b1b0a5a6da1637feed7ca91d43",
+    "ast_empty": true
+  },
+  "_config.yml": {
+    "mtime": 1796960390.7253067,
+    "seen": 1797621625.322053,
+    "ast_hash": "ecd43fa229f09fc4e617455357300925",
+    "semantic_hash": "ecd43fa229f09fc4e617455357300925"
+  },
+  "_data/contact.yml": {
+    "mtime": 1796960390.7283056,
+    "seen": 1797621625.3230677,
+    "ast_hash": "cfd86521972ec92844981234b25db6f2",
+    "semantic_hash": "cfd86521972ec92844981234b25db6f2",
+    "ast_empty": true
+  },
+  "_data/share.yml": {
+    "mtime": 1796960390.7295706,
+    "seen": 1797621625.3230677,
+    "ast_hash": "b4202f7522a3241397e8ca1fe489331a",
+    "semantic_hash": "b4202f7522a3241397e8ca1fe489331a"
+  },
+  "_plugins/posts-lastmod-hook.rb": {
+    "mtime": 1796960390.7318988,
+    "seen": 1797621625.32408,
+    "ast_hash": "03b485470179b8ec54af64eb3a535dbe",
+    "semantic_hash": "03b485470179b8ec54af64eb3a535dbe"
+  },
+  "assets/file/InstalledAppDetection.ps1": {
+    "mtime": 1796960391.0495918,
+    "seen": 1797621625.325093,
+    "ast_hash": "fc8a134566f05cc70fcdfd24f7965b9d",
+    "semantic_hash": "fc8a134566f05cc70fcdfd24f7965b9d"
+  },
+  "assets/file/UpdateAppToLatestVersion.ps1": {
+    "mtime": 1796960391.0533764,
+    "seen": 1797621625.326104,
+    "ast_hash": "9b05db06dca84c9d0c07ded5312d5a26",
+    "semantic_hash": "9b05db06dca84c9d0c07ded5312d5a26"
+  }
+}
